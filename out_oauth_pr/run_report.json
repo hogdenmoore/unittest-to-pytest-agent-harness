@@ -1,0 +1,791 @@
+{
+  "summary": {
+    "files": 58,
+    "done": 56,
+    "stuck": 2,
+    "done_pct": 96.6,
+    "total_attempts": 333
+  },
+  "counts": {
+    "CONVERT": 0,
+    "PASS": 0,
+    "LINT": 0,
+    "DONE": 56,
+    "STUCK": 2
+  },
+  "attempts_histogram": {
+    "1": 6,
+    "2": 14,
+    "3": 6,
+    "4": 3,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 4,
+    "9": 2,
+    "10": 3,
+    "11": 2,
+    "12": 2,
+    "17": 1,
+    "18": 1
+  },
+  "cumulative_completion": [
+    {
+      "attempt": 1,
+      "done": 6,
+      "pct": 10.3
+    },
+    {
+      "attempt": 2,
+      "done": 20,
+      "pct": 34.5
+    },
+    {
+      "attempt": 3,
+      "done": 26,
+      "pct": 44.8
+    },
+    {
+      "attempt": 4,
+      "done": 29,
+      "pct": 50.0
+    },
+    {
+      "attempt": 5,
+      "done": 33,
+      "pct": 56.9
+    },
+    {
+      "attempt": 6,
+      "done": 37,
+      "pct": 63.8
+    },
+    {
+      "attempt": 7,
+      "done": 41,
+      "pct": 70.7
+    },
+    {
+      "attempt": 8,
+      "done": 45,
+      "pct": 77.6
+    },
+    {
+      "attempt": 9,
+      "done": 47,
+      "pct": 81.0
+    },
+    {
+      "attempt": 10,
+      "done": 50,
+      "pct": 86.2
+    },
+    {
+      "attempt": 11,
+      "done": 52,
+      "pct": 89.7
+    },
+    {
+      "attempt": 12,
+      "done": 54,
+      "pct": 93.1
+    },
+    {
+      "attempt": 13,
+      "done": 54,
+      "pct": 93.1
+    },
+    {
+      "attempt": 14,
+      "done": 54,
+      "pct": 93.1
+    },
+    {
+      "attempt": 15,
+      "done": 54,
+      "pct": 93.1
+    },
+    {
+      "attempt": 16,
+      "done": 54,
+      "pct": 93.1
+    },
+    {
+      "attempt": 17,
+      "done": 55,
+      "pct": 94.8
+    },
+    {
+      "attempt": 18,
+      "done": 56,
+      "pct": 96.6
+    }
+  ],
+  "tokens_per_file": [
+    {
+      "path": "tests/oauth1/rfc5849/endpoints/test_access_token.py",
+      "attempts": 3,
+      "stage": "DONE",
+      "tokens_in": 18374,
+      "tokens_out": 4959
+    },
+    {
+      "path": "tests/oauth1/rfc5849/endpoints/test_authorization.py",
+      "attempts": 3,
+      "stage": "DONE",
+      "tokens_in": 18861,
+      "tokens_out": 4952
+    },
+    {
+      "path": "tests/oauth1/rfc5849/endpoints/test_base.py",
+      "attempts": 4,
+      "stage": "DONE",
+      "tokens_in": 52024,
+      "tokens_out": 18473
+    },
+    {
+      "path": "tests/oauth1/rfc5849/endpoints/test_request_token.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 12357,
+      "tokens_out": 4370
+    },
+    {
+      "path": "tests/oauth1/rfc5849/endpoints/test_resource.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 12487,
+      "tokens_out": 4081
+    },
+    {
+      "path": "tests/oauth1/rfc5849/endpoints/test_signature_only.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 11522,
+      "tokens_out": 2760
+    },
+    {
+      "path": "tests/oauth1/rfc5849/test_client.py",
+      "attempts": 11,
+      "stage": "DONE",
+      "tokens_in": 181484,
+      "tokens_out": 50649
+    },
+    {
+      "path": "tests/oauth1/rfc5849/test_parameters.py",
+      "attempts": 5,
+      "stage": "DONE",
+      "tokens_in": 48847,
+      "tokens_out": 7693
+    },
+    {
+      "path": "tests/oauth1/rfc5849/test_request_validator.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 4689,
+      "tokens_out": 3493
+    },
+    {
+      "path": "tests/oauth1/rfc5849/test_signatures.py",
+      "attempts": 18,
+      "stage": "STUCK",
+      "tokens_in": 505124,
+      "tokens_out": 186770
+    },
+    {
+      "path": "tests/oauth1/rfc5849/test_utils.py",
+      "attempts": 9,
+      "stage": "DONE",
+      "tokens_in": 55681,
+      "tokens_out": 17744
+    },
+    {
+      "path": "tests/oauth2/rfc6749/clients/test_backend_application.py",
+      "attempts": 4,
+      "stage": "DONE",
+      "tokens_in": 12501,
+      "tokens_out": 6300
+    },
+    {
+      "path": "tests/oauth2/rfc6749/clients/test_base.py",
+      "attempts": 12,
+      "stage": "DONE",
+      "tokens_in": 166893,
+      "tokens_out": 56820
+    },
+    {
+      "path": "tests/oauth2/rfc6749/clients/test_legacy_application.py",
+      "attempts": 3,
+      "stage": "DONE",
+      "tokens_in": 11549,
+      "tokens_out": 6921
+    },
+    {
+      "path": "tests/oauth2/rfc6749/clients/test_mobile_application.py",
+      "attempts": 5,
+      "stage": "DONE",
+      "tokens_in": 29080,
+      "tokens_out": 8730
+    },
+    {
+      "path": "tests/oauth2/rfc6749/clients/test_service_application.py",
+      "attempts": 8,
+      "stage": "DONE",
+      "tokens_in": 90190,
+      "tokens_out": 24425
+    },
+    {
+      "path": "tests/oauth2/rfc6749/clients/test_web_application.py",
+      "attempts": 10,
+      "stage": "DONE",
+      "tokens_in": 135054,
+      "tokens_out": 35687
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_base_endpoint.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 5117,
+      "tokens_out": 3038
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_client_authentication.py",
+      "attempts": 7,
+      "stage": "DONE",
+      "tokens_in": 34105,
+      "tokens_out": 14583
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_credentials_preservation.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 11974,
+      "tokens_out": 6218
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_error_responses.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 24921,
+      "tokens_out": 14976
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_extra_credentials.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 4862,
+      "tokens_out": 2937
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+      "attempts": 3,
+      "stage": "DONE",
+      "tokens_in": 20231,
+      "tokens_out": 9831
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_metadata.py",
+      "attempts": 7,
+      "stage": "DONE",
+      "tokens_in": 27191,
+      "tokens_out": 11501
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_resource_owner_association.py",
+      "attempts": 11,
+      "stage": "DONE",
+      "tokens_in": 54981,
+      "tokens_out": 18105
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 13085,
+      "tokens_out": 3651
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_scope_handling.py",
+      "attempts": 1,
+      "stage": "DONE",
+      "tokens_in": 4104,
+      "tokens_out": 2760
+    },
+    {
+      "path": "tests/oauth2/rfc6749/endpoints/test_utils.py",
+      "attempts": 1,
+      "stage": "DONE",
+      "tokens_in": 1375,
+      "tokens_out": 189
+    },
+    {
+      "path": "tests/oauth2/rfc6749/grant_types/test_authorization_code.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 38393,
+      "tokens_out": 9359
+    },
+    {
+      "path": "tests/oauth2/rfc6749/grant_types/test_client_credentials.py",
+      "attempts": 7,
+      "stage": "DONE",
+      "tokens_in": 63752,
+      "tokens_out": 9416
+    },
+    {
+      "path": "tests/oauth2/rfc6749/grant_types/test_implicit.py",
+      "attempts": 6,
+      "stage": "DONE",
+      "tokens_in": 56618,
+      "tokens_out": 10411
+    },
+    {
+      "path": "tests/oauth2/rfc6749/grant_types/test_refresh_token.py",
+      "attempts": 6,
+      "stage": "DONE",
+      "tokens_in": 79658,
+      "tokens_out": 21642
+    },
+    {
+      "path": "tests/oauth2/rfc6749/grant_types/test_resource_owner_password.py",
+      "attempts": 7,
+      "stage": "DONE",
+      "tokens_in": 87546,
+      "tokens_out": 12708
+    },
+    {
+      "path": "tests/oauth2/rfc6749/test_parameters.py",
+      "attempts": 9,
+      "stage": "DONE",
+      "tokens_in": 140044,
+      "tokens_out": 44954
+    },
+    {
+      "path": "tests/oauth2/rfc6749/test_request_validator.py",
+      "attempts": 10,
+      "stage": "DONE",
+      "tokens_in": 47369,
+      "tokens_out": 11827
+    },
+    {
+      "path": "tests/oauth2/rfc6749/test_server.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 35919,
+      "tokens_out": 11866
+    },
+    {
+      "path": "tests/oauth2/rfc6749/test_tokens.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 17821,
+      "tokens_out": 4508
+    },
+    {
+      "path": "tests/oauth2/rfc6749/test_utils.py",
+      "attempts": 10,
+      "stage": "DONE",
+      "tokens_in": 65868,
+      "tokens_out": 19779
+    },
+    {
+      "path": "tests/oauth2/rfc8628/clients/test_device.py",
+      "attempts": 6,
+      "stage": "DONE",
+      "tokens_in": 16835,
+      "tokens_out": 8697
+    },
+    {
+      "path": "tests/oauth2/rfc8628/endpoints/test_device_application_server.py",
+      "attempts": 1,
+      "stage": "DONE",
+      "tokens_in": 8193,
+      "tokens_out": 441
+    },
+    {
+      "path": "tests/oauth2/rfc8628/endpoints/test_error_responses.py",
+      "attempts": 5,
+      "stage": "DONE",
+      "tokens_in": 43617,
+      "tokens_out": 5297
+    },
+    {
+      "path": "tests/oauth2/rfc8628/grant_types/test_device_code.py",
+      "attempts": 1,
+      "stage": "DONE",
+      "tokens_in": 8482,
+      "tokens_out": 1349
+    },
+    {
+      "path": "tests/oauth2/rfc8628/test_server.py",
+      "attempts": 3,
+      "stage": "DONE",
+      "tokens_in": 8064,
+      "tokens_out": 6177
+    },
+    {
+      "path": "tests/openid/connect/core/endpoints/test_claims_handling.py",
+      "attempts": 1,
+      "stage": "DONE",
+      "tokens_in": 3953,
+      "tokens_out": 1691
+    },
+    {
+      "path": "tests/openid/connect/core/endpoints/test_openid_connect_params_handling.py",
+      "attempts": 5,
+      "stage": "DONE",
+      "tokens_in": 33036,
+      "tokens_out": 7118
+    },
+    {
+      "path": "tests/openid/connect/core/endpoints/test_refresh_token.py",
+      "attempts": 1,
+      "stage": "DONE",
+      "tokens_in": 3043,
+      "tokens_out": 867
+    },
+    {
+      "path": "tests/openid/connect/core/endpoints/test_userinfo_endpoint.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 9802,
+      "tokens_out": 1988
+    },
+    {
+      "path": "tests/openid/connect/core/grant_types/test_authorization_code.py",
+      "attempts": 12,
+      "stage": "DONE",
+      "tokens_in": 245143,
+      "tokens_out": 46434
+    },
+    {
+      "path": "tests/openid/connect/core/grant_types/test_base.py",
+      "attempts": 3,
+      "stage": "DONE",
+      "tokens_in": 26907,
+      "tokens_out": 5703
+    },
+    {
+      "path": "tests/openid/connect/core/grant_types/test_dispatchers.py",
+      "attempts": 8,
+      "stage": "DONE",
+      "tokens_in": 87308,
+      "tokens_out": 14249
+    },
+    {
+      "path": "tests/openid/connect/core/grant_types/test_hybrid.py",
+      "attempts": 18,
+      "stage": "STUCK",
+      "tokens_in": 409793,
+      "tokens_out": 65907
+    },
+    {
+      "path": "tests/openid/connect/core/grant_types/test_implicit.py",
+      "attempts": 17,
+      "stage": "DONE",
+      "tokens_in": 323491,
+      "tokens_out": 68089
+    },
+    {
+      "path": "tests/openid/connect/core/grant_types/test_refresh_token.py",
+      "attempts": 18,
+      "stage": "DONE",
+      "tokens_in": 333278,
+      "tokens_out": 66135
+    },
+    {
+      "path": "tests/openid/connect/core/test_request_validator.py",
+      "attempts": 4,
+      "stage": "DONE",
+      "tokens_in": 6800,
+      "tokens_out": 2956
+    },
+    {
+      "path": "tests/openid/connect/core/test_server.py",
+      "attempts": 8,
+      "stage": "DONE",
+      "tokens_in": 96819,
+      "tokens_out": 20972
+    },
+    {
+      "path": "tests/openid/connect/core/test_tokens.py",
+      "attempts": 2,
+      "stage": "DONE",
+      "tokens_in": 5800,
+      "tokens_out": 4739
+    },
+    {
+      "path": "tests/test_common.py",
+      "attempts": 8,
+      "stage": "DONE",
+      "tokens_in": 60989,
+      "tokens_out": 27220
+    },
+    {
+      "path": "tests/test_uri_validate.py",
+      "attempts": 6,
+      "stage": "DONE",
+      "tokens_in": 30058,
+      "tokens_out": 14029
+    }
+  ],
+  "stage_funnel": {
+    "reached_G1": 58,
+    "cleared_G1": 58,
+    "reached_G2": 58,
+    "cleared_G2": 51,
+    "reached_G4": 51,
+    "cleared_G4": 20,
+    "stuck_died_at": {
+      "LINT": 1,
+      "PASS": 1
+    }
+  },
+  "error_taxonomy": {
+    "PASS": [
+      {
+        "err_sig": "Every original test must stay present and passing; do not drop, rename, or skip any test.",
+        "count": 28
+      },
+      {
+        "err_sig": "============================ no tests ran in N.04s =============================",
+        "count": 23
+      },
+      {
+        "err_sig": "============================ no tests ran in N.03s =============================",
+        "count": 20
+      },
+      {
+        "err_sig": "ImportError: cannot import name 'X' from 'X' (PATH)",
+        "count": 15
+      },
+      {
+        "err_sig": "============================ no tests ran in N.05s =============================",
+        "count": 12
+      },
+      {
+        "err_sig": "============================ no tests ran in N.02s =============================",
+        "count": 4
+      },
+      {
+        "err_sig": "...Full output truncated (N lines hidden), use 'X' to show",
+        "count": 4
+      },
+      {
+        "err_sig": "============================ no tests ran in N.06s =============================",
+        "count": 3
+      }
+    ],
+    "LINT": [
+      {
+        "err_sig": "warning: Selection `CPY` has no effect because preview is not enabled.",
+        "count": 73
+      },
+      {
+        "err_sig": "jwt.exceptions.InvalidKeyError: Could not parse the provided public key.",
+        "count": 5
+      },
+      {
+        "err_sig": "jwt.exceptions.InvalidKeyError: Invalid private key",
+        "count": 4
+      },
+      {
+        "err_sig": "ValueError: Invalid private key",
+        "count": 2
+      },
+      {
+        "err_sig": "+ ECrDNoq1VYzzzzzzzzzyAK7TwZNtPnkqatqZZ&just-a-string%N%N%N%20asdasd",
+        "count": 1
+      },
+      {
+        "err_sig": "============================ no tests ran in N.01s =============================",
+        "count": 1
+      },
+      {
+        "err_sig": "NameError: name 'X' is not defined",
+        "count": 1
+      }
+    ],
+    "CONVERT": [
+      {
+        "err_sig": "setUp method",
+        "count": 2
+      },
+      {
+        "err_sig": "syntax error: invalid syntax (<unknown>, line N)",
+        "count": 1
+      }
+    ]
+  },
+  "cost": {
+    "per_model": {
+      "openai/gpt-oss-120b": {
+        "in": 3388340,
+        "cached": 469206,
+        "out": 999192,
+        "cost_usd": 0.4447
+      },
+      "zai-org/GLM-5.1-FP8": {
+        "in": 105516,
+        "cached": 0,
+        "out": 59952,
+        "cost_usd": 0.2026
+      }
+    },
+    "tokens": {
+      "uncached_in": 3493856,
+      "cached_in": 469206,
+      "out": 1059144
+    },
+    "split_usd": {
+      "swarm": 0.4447,
+      "triage_escalation": 0.2026
+    },
+    "total_usd": 0.6473,
+    "frontier_tiers": {
+      "mini-class (GPT-4o-mini / Claude Haiku)": {
+        "cost_usd": 1.1783,
+        "multiple": 1.8
+      },
+      "mid (GPT-4o / Claude Sonnet)": {
+        "cost_usd": 19.4668,
+        "multiple": 30.1
+      },
+      "premium (GPT-4 Turbo / Claude Opus)": {
+        "cost_usd": 67.1821,
+        "multiple": 103.8
+      }
+    },
+    "frontier_multiple_range": [
+      1.8,
+      103.8
+    ],
+    "frontier_headline_tier": "mid (GPT-4o / Claude Sonnet)",
+    "frontier_counterfactual_usd": 19.4668,
+    "frontier_multiple": 30.1,
+    "cost_per_migrated_file_usd": 0.0116,
+    "tokens_per_migrated_file": 89682,
+    "single_pass": {
+      "tokens": {
+        "input": 147166,
+        "output": 85610,
+        "context_tokens": 55431,
+        "test_tokens": 90581,
+        "scaffolding_tokens": 1154,
+        "context_files": 43
+      },
+      "input_redundancy_x": 26.9,
+      "tiers": {
+        "mid (GPT-4o / Claude Sonnet)": {
+          "cost_usd": 1.224,
+          "multiple_vs_sail": 1.9
+        },
+        "premium (GPT-4 Turbo / Claude Opus)": {
+          "cost_usd": 4.04,
+          "multiple_vs_sail": 6.2
+        }
+      },
+      "note": "frontier cost if it read each module/test once (no re-reads) and output each file once, vs actual Sail cost. >1x means Sail is cheaper even granting the frontier model a perfect single pass."
+    }
+  },
+  "coverage": {
+    "source": "oauthlib",
+    "before": {
+      "raw": "TOTAL 3298 241 894 98 91%",
+      "cover": "91%",
+      "cover_pct": 91,
+      "stmts": 3298,
+      "miss": 241
+    },
+    "after": {
+      "raw": "TOTAL 3298 241 894 98 91%",
+      "cover": "91%",
+      "cover_pct": 91,
+      "stmts": 3298,
+      "miss": 241
+    },
+    "regressed": false,
+    "note": "measured on the 56 migrated files (2 stuck excluded); identical before/after"
+  },
+  "test_presence": {
+    "baseline_tests_total": 684,
+    "baseline_tests_in_migrated": 565,
+    "migrated_files": 56,
+    "dropped_or_newly_skipped": 0,
+    "note": "G2/G4 require every baseline test stay collected and passing; a DONE file provably preserved all of them (0 silent drops/renames/skips)."
+  },
+  "shared_helper": {
+    "modules": [
+      "tests/oauth2/rfc6749/endpoints/test_utils.py",
+      "tests/oauth2/rfc6749/grant_types/test_authorization_code.py",
+      "tests/openid/connect/core/grant_types/test_authorization_code.py",
+      "tests/unittest/__init__.py"
+    ],
+    "dependent_files": 54,
+    "dependent_done": 52,
+    "dependent_stuck": 2,
+    "attempts_histogram": {
+      "1": 3,
+      "2": 14,
+      "3": 6,
+      "4": 3,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 4,
+      "9": 2,
+      "10": 3,
+      "11": 2,
+      "12": 2,
+      "17": 1,
+      "18": 1
+    },
+    "mean_attempts_shared": 5.6,
+    "mean_attempts_other": 2.0
+  },
+  "model_mix": {
+    "files_total": 58,
+    "finished_cheap_only": 55,
+    "escalated_to_orch": 3,
+    "done_escalated": 1
+  },
+  "marginal_recovery": [
+    {
+      "window": "1-10",
+      "recovered": 50
+    },
+    {
+      "window": "11-20",
+      "recovered": 6
+    }
+  ],
+  "infra": {
+    "wall_clock_s": 5852.6,
+    "crashes_survived": 0,
+    "files_redone_after_crash": 0,
+    "checkpoints": 19,
+    "rounds": 18,
+    "asleep_s": 0,
+    "note_active_time": "v1 sync path does not sleep; idle-billing win lands in v2 batch+sleep()."
+  },
+  "stuck_files": [
+    {
+      "path": "tests/oauth1/rfc5849/test_signatures.py",
+      "stage_died": "LINT",
+      "attempts": 18,
+      "last_error": "lint fix broke tests/coverage:\nno tests collected / collection error:\n============================= test session starts ==============================\ncollecting ... collected 0 items\n\n============================ no tests ran in 0.01s ============================="
+    },
+    {
+      "path": "tests/openid/connect/core/grant_types/test_hybrid.py",
+      "stage_died": "PASS",
+      "attempts": 18,
+      "last_error": "no tests collected / collection error:\n============================= test session starts ==============================\ncollecting ... collected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____ ERROR collecting tests/openid/connect/core/grant_types/test_hybrid.py _____\nImportError while importing test module '/repo/tests/openid/connect/core/grant_types/test_hybrid.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/opt/sail/python/cpython-3.9.6-linux-aarch64-gnu/lib/python3.9/importlib/__init__.py:127: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\ntests/openid/connect/core/grant_types/test_hybrid.py:18: in <module>\n    from tests.oauth2.rfc6749.grant_types.test_hybrid import (\nE   ModuleNotFoundError: No module named 'tests.oauth2.rfc6749.grant_types.test_hybrid'\n=========================== short test summary info ============================\nERROR tests/openid/connect/core/grant_types/test_hybrid.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n=============================== 1 error in 0.16s ==============================="
+    }
+  ],
+  "config": {
+    "max_attempts": 75,
+    "swarm_model": "openai/gpt-oss-120b",
+    "orch_model": "zai-org/GLM-5.1-FP8",
+    "escalate_model_at": 5
+  }
+}

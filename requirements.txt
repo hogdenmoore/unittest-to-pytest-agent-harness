@@ -1,0 +1,8 @@
+# Controller deps. The box itself only needs git/python/pytest/ruff (baked into
+# the custom Image). The offline path needs pytest + ruff on the host too.
+openai>=1.66.0
+sail-sdk
+tiktoken          # exact token counts for the single-pass / coverage stats
+# offline/local backend + green baseline:
+pytest>=8.0
+ruff>=0.6
